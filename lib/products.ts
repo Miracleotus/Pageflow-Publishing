@@ -6,6 +6,7 @@ export type Product = {
   fullDesc: string;
   price: number;
   category: "Business" | "Technology" | "Finance" | "Career & Development" | "Creative Skills";
+  image: string;
 };
 
 export const products: Product[] = [
@@ -17,6 +18,7 @@ export const products: Product[] = [
     fullDesc: "Covers market positioning, competitive differentiation, growth prioritization, and a quarterly planning framework. Includes strategy canvases and worked examples.",
     price: 24.00,
     category: "Business",
+    image: "/products/the-strategic-founder.svg",
   },
   {
     id: "2",
@@ -26,6 +28,7 @@ export const products: Product[] = [
     fullDesc: "Covers the psychology of pricing, value-based frameworks, price positioning, anchoring, and a guide to raising prices without losing clients.",
     price: 22.00,
     category: "Business",
+    image: "/products/profitable-pricing-strategy.svg",
   },
   {
     id: "3",
@@ -35,6 +38,7 @@ export const products: Product[] = [
     fullDesc: "Covers prompt engineering, AI writing, data analysis, and productivity workflows. Includes 50 tested prompt templates for non-technical users.",
     price: 26.00,
     category: "Technology",
+    image: "/products/ai-tools-for-business.svg",
   },
   {
     id: "4",
@@ -44,6 +48,7 @@ export const products: Product[] = [
     fullDesc: "Covers advanced formulas, pivot tables, data visualization, and analytical workflows. Download includes template files.",
     price: 22.00,
     category: "Technology",
+    image: "/products/excel-mastery.svg",
   },
   {
     id: "5",
@@ -53,6 +58,7 @@ export const products: Product[] = [
     fullDesc: "Covers cash flow management, debt elimination, emergency funds, investment fundamentals, and tax-efficient investing.",
     price: 22.00,
     category: "Finance",
+    image: "/products/personal-finance-blueprint.svg",
   },
   {
     id: "6",
@@ -62,6 +68,7 @@ export const products: Product[] = [
     fullDesc: "Covers personal brand positioning, visibility, salary negotiation, and navigating organizational politics. Written by an executive coach.",
     price: 21.00,
     category: "Career & Development",
+    image: "/products/career-strategy-playbook.svg",
   },
   {
     id: "7",
@@ -71,5 +78,6 @@ export const products: Product[] = [
     fullDesc: "Covers persuasion psychology, ad copy, website copy, and email sequences. Includes 30 annotated examples across formats.",
     price: 24.00,
     category: "Creative Skills",
+    image: "/products/copywriters-complete-guide.svg",
   },
 ];

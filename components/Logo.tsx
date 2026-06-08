@@ -5,8 +5,8 @@ export default function Logo() {
   return (
     <Link href="/" className="flex items-center">
       <Image
-        src="/pisired-logo.svg"
-        alt="Pisired"
+        src="/pisire-logo.svg"
+        alt="Pisire"
         width={150}
         height={40}
         className="h-9 w-auto"

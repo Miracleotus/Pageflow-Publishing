@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" fill="none">
+  <rect width="400" height="560" fill="#0f172a"/>
+  <rect x="0" y="0" width="400" height="560" fill="url(#grad1)"/>
+  <defs>
+    <linearGradient id="grad1" x1="0" y1="0" x2="400" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <!-- Compass rose -->
+  <circle cx="200" cy="220" r="100" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.25" fill="none"/>
+  <circle cx="200" cy="220" r="70" stroke="#10b981" stroke-width="1" stroke-opacity="0.15" fill="none"/>
+  <circle cx="200" cy="220" r="12" fill="#10b981" fill-opacity="0.9"/>
+  <!-- North arrow -->
+  <polygon points="200,120 207,200 200,208 193,200" fill="#10b981"/>
+  <!-- South arrow -->
+  <polygon points="200,320 207,240 200,232 193,240" fill="#334155"/>
+  <!-- East arrow -->
+  <polygon points="300,220 220,213 212,220 220,227" fill="#334155"/>
+  <!-- West arrow -->
+  <polygon points="100,220 180,213 188,220 180,227" fill="#334155"/>
+  <!-- Cross lines -->
+  <line x1="200" y1="130" x2="200" y2="190" stroke="#10b981" stroke-width="1" stroke-opacity="0.4"/>
+  <line x1="200" y1="250" x2="200" y2="310" stroke="#475569" stroke-width="1" stroke-opacity="0.3"/>
+  <line x1="110" y1="220" x2="170" y2="220" stroke="#475569" stroke-width="1" stroke-opacity="0.3"/>
+  <line x1="230" y1="220" x2="290" y2="220" stroke="#475569" stroke-width="1" stroke-opacity="0.3"/>
+  <!-- Diagonal markers -->
+  <line x1="130" y1="150" x2="165" y2="185" stroke="#10b981" stroke-width="1" stroke-opacity="0.2"/>
+  <line x1="235" y1="255" x2="270" y2="290" stroke="#475569" stroke-width="1" stroke-opacity="0.2"/>
+  <line x1="270" y1="150" x2="235" y2="185" stroke="#475569" stroke-width="1" stroke-opacity="0.2"/>
+  <line x1="130" y1="290" x2="165" y2="255" stroke="#475569" stroke-width="1" stroke-opacity="0.2"/>
+  <!-- Category label -->
+  <text x="200" y="380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#10b981" letter-spacing="4">BUSINESS</text>
+  <!-- Title -->
+  <text x="200" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#f8fafc">The Strategic</text>
+  <text x="200" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#f8fafc">Founder</text>
+  <!-- Author line -->
+  <line x1="80" y1="480" x2="320" y2="480" stroke="#10b981" stroke-width="0.5" stroke-opacity="0.4"/>
+  <text x="200" y="502" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8" letter-spacing="2">PISIRE PRESS</text>
+  <!-- Corner marks -->
+  <rect x="24" y="24" width="20" height="2" fill="#10b981" fill-opacity="0.5"/>
+  <rect x="24" y="24" width="2" height="20" fill="#10b981" fill-opacity="0.5"/>
+  <rect x="356" y="24" width="20" height="2" fill="#10b981" fill-opacity="0.5"/>
+  <rect x="374" y="24" width="2" height="20" fill="#10b981" fill-opacity="0.5"/>
+</svg>

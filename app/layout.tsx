@@ -5,22 +5,23 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { CartProvider } from "@/context/CartContext";
+import { CurrencyProvider } from "@/context/CurrencyContext";
 import CartDrawer from "@/components/CartDrawer";
 
 const lexend = Lexend({
   subsets: ["latin"],
-  variable: "--font-playfair", // Kept original variable name to match tailwind.config
+  variable: "--font-playfair",
 });
 
 const inter = Inter({
   subsets: ["latin"],
-  variable: "--font-dm-sans", // Kept original variable name to match tailwind.config
+  variable: "--font-dm-sans",
 });
 
 export const metadata: Metadata = {
-  title: "Pisired | Where Every Story Finds Its Flow",
-  description: "Discover a curated sanctuary of premium ebooks designed for the modern reader.",
-}
+  title: "Pisire | Where Every Story Finds Its Flow",
+  description: "Discover a curated sanctuary of premium guides and books designed for the modern professional.",
+};
 
 export default function RootLayout({
   children,
@@ -30,12 +31,14 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${lexend.variable} ${inter.variable}`}>
       <body className="bg-slate-50 text-slate-900 antialiased" suppressHydrationWarning>
-        <CartProvider>
-          <Navbar />
-          <CartDrawer />
-          {children}
-          <Footer />
-        </CartProvider>
+        <CurrencyProvider>
+          <CartProvider>
+            <Navbar />
+            <CartDrawer />
+            {children}
+            <Footer />
+          </CartProvider>
+        </CurrencyProvider>
       </body>
     </html>
   );
