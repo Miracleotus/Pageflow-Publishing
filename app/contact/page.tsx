@@ -30,8 +30,8 @@ export default function ContactPage() {
               </li>
               <li>
                 <strong>Phone:</strong>{" "}
-                <a href="tel:+2348171077143" className="text-emerald-600 hover:underline">
-                  +234 817 107 7143
+                <a href="tel:+2349073959674" className="text-emerald-600 hover:underline">
+                  09073959674
                 </a>
               </li>
               <li><strong>Support Hours:</strong> Monday – Friday, 9:00 AM to 6:00 PM</li>

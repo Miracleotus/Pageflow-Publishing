@@ -69,8 +69,8 @@ export default function ShippingPage() {
               info@pisire.com
             </a>{" "}
             or call{" "}
-            <a href="tel:+2348171077143" className="text-emerald-600 hover:underline">
-              +234 817 107 7143
+            <a href="tel:+2349073959674" className="text-emerald-600 hover:underline">
+              09073959674
             </a>{" "}
             during business hours (Monday – Friday, 9:00 AM – 6:00 PM WAT).
           </p>
